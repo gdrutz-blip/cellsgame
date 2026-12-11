@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'self'">
+  <title>Teacher Page · Micro Mission</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="teacher-page">
+  <header class="topbar">
+    <a class="back" href="../">← Stops</a>
+    <h1>Teacher page</h1>
+  </header>
+
+  <main class="game teacher">
+    <section class="share-card">
+      <div class="share-text">
+        <h2>Share the site</h2>
+        <p class="site-url">gdrutz-blip.github.io/cellsgame</p>
+        <p>Post the link in Google Classroom, or write it on the board. To open only the stops you’ve taught, post the link for the lesson you’re on (below).</p>
+        <div class="actions no-print">
+          <button type="button" class="btn primary" id="print-page">Print this page</button>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>How to use it</h2>
+      <ul>
+        <li><strong>Any point in the unit:</strong> a tiny craft explores the cell, with a stop for each lesson. Set <strong>We’ve learned up to</strong> under <strong>Full class and unit review</strong>, below the stops on the home screen, or post a lesson link below, and only the stops you’ve taught are open. Later stops show “Opens after Lesson N”.</li>
+        <li><strong>After a lesson:</strong> students play that lesson’s stop on its own (5 questions). It works as an exit-ticket review, an early-finisher task or homework.</li>
+        <li><strong>The full trip:</strong> visits every open stop in order, 1 to 3 questions each (students pick Short, Medium or Long). Partway through the unit it is a review of what you’ve covered so far. After Lesson 23 it is a whole-unit review before the test.</li>
+        <li><strong>Quiz Checkpoint (Lesson 7):</strong> one question from each of the first six stops, for quiz review.</li>
+        <li><strong>Build-an-Organelle (Lessons 8 to 12):</strong> four stops on the organelle menu, structure and function, how organelles work together, and the museum. Lessons 10 and 11 share one stop.</li>
+        <li><strong>Second Checkpoint (Lesson 22):</strong> one question from each stop from Lesson 13 to 19, for retrieval review.</li>
+        <li><strong>Home Base (Lesson 23):</strong> read-the-data questions like Review Station 7, a review-station question, and a mix from the whole unit.</li>
+        <li><strong>Short year:</strong> the News Desk is one period now (Lesson 19), so Lessons 20 and 21 have no stop. If you skip Lesson 22 too, choose Lesson 23 after the News Desk and everything opens.</li>
+        <li><strong>On the classroom board:</strong> tick <strong>Classroom board</strong> for bigger text, and <strong>Two teams take turns</strong> to play Team A against Team B. Teams get 2 points for a first-try answer and 1 for a second try.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How a question works</h2>
+      <ul>
+        <li>A wrong answer sends the craft off course, with a detour that comes from that lesson (for example, an amoeba traps it in a food vacuole), and a hint.</li>
+        <li>A second wrong answer shows the answer and why. True or false and two-choice sorting questions show the answer after one wrong try.</li>
+        <li>Every answer shows which lesson file it came from, so students can look back.</li>
+        <li>Scoring: 2 points first try, 1 second try. A finished stop earns 1 to 3 stars on that device. The trip and the review stops list the stops worth another look.</li>
+        <li>Questions and choices come in a new order each time. There are no timers and nothing flashes. Stars are kept in the browser only: no accounts, nothing sent anywhere.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Lesson links</h2>
+      <p>Each link opens the game with that lesson set as the last one taught. It sets the device the student is on; they can still change it on the home screen.</p>
+      <div class="table-wrap">
+        <table class="teacher-table">
+          <thead><tr><th scope="col">Lesson</th><th scope="col">Stop</th><th scope="col">Lesson title</th><th scope="col">Link to post</th></tr></thead>
+          <tbody id="lesson-links"></tbody>
+        </table>
+      </div>
+      <p class="small">Lessons 20 and 21 have no stop (the News Desk is one period now). Lesson 24 is the unit test and Lesson 25 is a buffer day. Add <code>&amp;board=1</code> to a link to open it with big text.</p>
+    </section>
+
+    <section>
+      <h2>Not in the game</h2>
+      <ul>
+        <li>Questions from the Cells Quiz (Google Form) and the unit test are not copied into the game, so it doesn’t give them away.</li>
+        <li>Labelling diagrams, sketching and the written paragraph are practised in class, not here.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Every question and answer</h2>
+      <p>All <span id="q-count"></span> questions, with the answer and the lesson file each one came from. Open a stop to see its questions.</p>
+      <div id="all-questions"></div>
+    </section>
+  </main>
+
+  <script src="../assets/js/stops.js"></script>
+  <script src="../assets/js/questions.js"></script>
+  <script src="../assets/js/common.js"></script>
+  <script src="../assets/js/teacher.js"></script>
+</body>
+</html>
