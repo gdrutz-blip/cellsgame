@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'self'">
+  <title>Micro Mission</title>
+  <meta name="description" content="Grade 8 Science Unit 1: Cells. Shrink down and explore the cell, a stop for each lesson.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="home">
+
+  <!-- ===== Home: choose a stop ===== -->
+  <div id="home-view">
+    <header class="home-header">
+      <h1>Micro Mission</h1>
+      <p class="lede">Unit 1: Cells. Shrink down in a tiny craft and explore cells, from cell theory to osmosis. Wrong answers send the craft off course.</p>
+    </header>
+
+    <main>
+      <div class="cabinet">
+        <div class="marquee" aria-hidden="true">MICRO MISSION · CHOOSE A STOP</div>
+        <div class="screen">
+          <ol class="tiles" id="tiles" aria-label="Stops"></ol>
+        </div>
+        <div class="controls" aria-hidden="true"><span class="wave"></span><span class="btn-dot a"></span><span class="btn-dot b"></span></div>
+      </div>
+
+      <form class="setup" id="setup" aria-labelledby="review-heading">
+        <h2 class="setup-title" id="review-heading">Full class and unit review</h2>
+        <div class="setup-field">
+          <label for="upto">We’ve learned up to</label>
+          <select id="upto"></select>
+        </div>
+        <div class="setup-field">
+          <label for="per-stop">Full trip length</label>
+          <select id="per-stop">
+            <option value="1">Short: 1 question a stop</option>
+            <option value="2">Medium: 2 questions a stop</option>
+            <option value="3">Long: 3 questions a stop</option>
+          </select>
+        </div>
+        <div class="checks">
+          <label class="check"><input type="checkbox" id="board"> Classroom board (big text)</label>
+          <label class="check"><input type="checkbox" id="teams"> Two teams take turns</label>
+        </div>
+        <div class="trip-box">
+          <a class="btn primary" id="start-trip" href="#trip">Start the full trip</a>
+          <span class="trip-note" id="trip-note"></span>
+        </div>
+      </form>
+    </main>
+
+    <footer class="home-footer">
+      <p>Your stars are saved on this device only. Nothing is sent anywhere.</p>
+      <button type="button" class="link-button" id="reset-progress">Reset my stars</button>
+      <p><a href="teacher/">For teachers: how to use this site</a></p>
+    </footer>
+  </div>
+
+  <!-- ===== Play ===== -->
+  <div id="play-view" hidden>
+    <div class="topbar">
+      <a class="back" href="#">← Stops</a>
+      <h1 id="play-title">Micro Mission</h1>
+      <span class="score" id="score" aria-live="polite"></span>
+    </div>
+    <main class="game">
+      <div class="track" id="track">
+        <div class="track-line" aria-hidden="true"></div>
+        <ol class="track-stops" id="track-stops" aria-label="The craft’s path"></ol>
+      </div>
+
+      <div id="round">
+        <p class="key-move" id="intro"></p>
+        <div class="progress-row">
+          <span id="progress-text"></span>
+          <progress id="progress" max="1" value="0"></progress>
+        </div>
+        <p class="turn" id="turn" hidden></p>
+        <h2 class="prompt" id="prompt" tabindex="-1"></h2>
+        <div id="answer-area"></div>
+        <div class="feedback" id="feedback" aria-live="polite"></div>
+        <div class="actions">
+          <button type="button" class="btn primary" id="next" hidden>Next question</button>
+        </div>
+      </div>
+
+      <section class="summary" id="summary" hidden>
+        <h2 id="summary-title" tabindex="-1"></h2>
+        <p class="big-stars" id="summary-stars" aria-hidden="true"></p>
+        <div id="summary-body"></div>
+        <div class="actions">
+          <button type="button" class="btn primary" id="again">Play again</button>
+          <a class="btn" href="#">Choose a stop</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="assets/js/stops.js"></script>
+  <script src="assets/js/questions.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/game.js"></script>
+</body>
+</html>
