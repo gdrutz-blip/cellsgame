@@ -35,7 +35,9 @@
   function renderHome() {
     settings = MM.getSettings();
     document.body.classList.toggle('board', settings.board);
-    $('upto').value = String(settings.upto);
+    // A lesson with no stop (like 10 to 12) shows as the last stop taught before it.
+    var shown = MM.STOPS.filter(function (s) { return s.lesson <= settings.upto; }).pop();
+    $('upto').value = String(shown ? shown.lesson : MM.STOPS[0].lesson);
     $('per-stop').value = String(settings.perStop);
     $('board').checked = settings.board;
     $('teams').checked = settings.teams;

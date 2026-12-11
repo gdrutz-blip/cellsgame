@@ -4,7 +4,7 @@
  * has been taught up to that lesson.
  *
  * Lesson numbers follow the Cells teacher guide (25 lessons). Some lessons have no stop:
- *   Lessons 10 and 11 are two build days, so they share one stop.
+ *   Lessons 10 to 12 (Build-an-Organelle build days and the Organelle Museum) have no stop.
  *   Lessons 20 and 21 (News Desk days 2 and 3) were cut when the News Desk became one period.
  *   Lesson 24 is the unit test and Lesson 25 is a buffer day.
  *
@@ -100,24 +100,6 @@
       ]
     },
     {
-      id: 'factory', lesson: 10, lessonLabel: 'Lessons 10–11', icon: '🏭', name: 'The Protein Factory', topic: 'Organelles working together',
-      lessonTitle: 'Build-an-Organelle: Build',
-      intro: 'Build days. Follow a protein from where it’s made to where it leaves the cell.',
-      detours: [
-        'The craft was packed into a vesicle too early. The Golgi hasn’t finished with it yet.',
-        'The craft floated past a ribosome and missed the protein being built.'
-      ]
-    },
-    {
-      id: 'museum', lesson: 12, icon: '🏛️', name: 'The Organelle Museum', topic: 'Every organelle and its partners',
-      lessonTitle: 'The Organelle Museum',
-      intro: 'Grab your passport. Visit every model at the Organelle Museum.',
-      detours: [
-        'The craft wandered into the wrong exhibit. Check your passport.',
-        'A lysosome broke the craft’s map down with its enzymes.'
-      ]
-    },
-    {
       id: 'unicell', lesson: 13, icon: '🦠', name: 'One Cell or Many?', topic: 'Unicellular and multicellular',
       lessonTitle: 'Unicellular vs. Multicellular',
       intro: 'The craft meets an amoeba: one cell that does every job. You are about 30 trillion cells.',
@@ -184,7 +166,7 @@
       id: 'checkpoint2', lesson: 22, icon: '🛰️', name: 'Second Checkpoint', topic: 'Mixed review of Lessons 13 to 19',
       lessonTitle: 'Retrieval Review', boss: true,
       from: ['unicell', 'jigsaw', 'organize', 'diffuse', 'candy', 'potato', 'tech'],
-      intro: 'Find your weakest topics. This checkpoint mixes one question from each stop since the museum.',
+      intro: 'Find your weakest topics. This checkpoint mixes one question from each stop since Lesson 13.',
       detours: [
         'The craft lost its signal and has to retrace its path.',
         'The craft drifted off course. Check your weakest topics.'

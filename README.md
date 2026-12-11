@@ -27,8 +27,6 @@ Teacher page: **https://gdrutz-blip.github.io/cellsgame/teacher/**
 | 7 | Quiz Checkpoint (one question from each of Stops 1 to 6) |
 | 8 | The Organelle Menu |
 | 9 | Shape Fits the Job |
-| 10–11 | The Protein Factory |
-| 12 | The Organelle Museum |
 | 13 | One Cell or Many? |
 | 14 | Cells, Cells and More Cells |
 | 15 | Climb the Ladder |
@@ -39,7 +37,7 @@ Teacher page: **https://gdrutz-blip.github.io/cellsgame/teacher/**
 | 22 | Second Checkpoint (one question from each of Lessons 13 to 19) |
 | 23 | Home Base (read the data, review stations and the whole unit) |
 
-Lessons 20 and 21 have no stop: the News Desk is one period now. Lesson 24 is the unit test and Lesson 25 is a buffer day.
+Lessons 10 to 12 (Build-an-Organelle build days and the museum) and Lessons 20 and 21 have no stop: the News Desk is one period now. Lesson 24 is the unit test and Lesson 25 is a buffer day.
 Questions from the Cells Quiz and the unit test are not copied into the game.
 
 ## Turn on GitHub Pages (one time)
