@@ -4,7 +4,9 @@
  * has been taught up to that lesson.
  *
  * Lesson numbers follow the Cells teacher guide (25 lessons). Some lessons have no stop:
+ *   Lessons 8 and 9 (Cells Quiz day, then Build-an-Organelle planning) share one stop.
  *   Lessons 10 to 12 (Build-an-Organelle build days and the Organelle Museum) have no stop.
+ *   The game sticks to the 7 core structures in the Cell City handout, Part B.
  *   Lessons 20 and 21 (News Desk days 2 and 3) were cut when the News Desk became one period.
  *   Lesson 24 is the unit test and Lesson 25 is a buffer day.
  *
@@ -82,21 +84,12 @@
       ]
     },
     {
-      id: 'menu', lesson: 8, icon: '📋', name: 'The Organelle Menu', topic: 'Ten organelles and their jobs',
-      lessonTitle: 'Cells Quiz + Project Launch',
-      intro: 'The Build-an-Organelle menu has ten organelles. Meet the new ones.',
-      detours: [
-        'The craft spun the wheel and landed on the wrong organelle. Spin again.',
-        'The craft got packed into a vesicle and carried off to the wrong spot.'
-      ]
-    },
-    {
-      id: 'shape', lesson: 9, icon: '📐', name: 'Shape Fits the Job', topic: 'Structure and function',
-      lessonTitle: 'Build-an-Organelle: Plan',
+      id: 'shape', lesson: 8, lessonLabel: 'Lessons 8–9', icon: '📐', name: 'Shape Fits the Job', topic: 'Structure and function of the 7 core structures',
+      lessonTitle: 'Build-an-Organelle: Launch and Plan',
       intro: 'Plan your model. An organelle’s shape (structure) helps it do its job (function).',
       detours: [
         'The craft got lost in the folds inside a mitochondrion. Lots of folds means lots of space.',
-        'The craft rolled down a tube of the ER and came out somewhere new.'
+        'The craft bounced off a stiff cell wall. Plant cells keep their shape.'
       ]
     },
     {

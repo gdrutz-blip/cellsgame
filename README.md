@@ -2,7 +2,7 @@
 
 A review game for Grade 8 Science, Unit 1: Cells (2022 Ontario curriculum, Strand B).
 Students shrink down in a tiny craft and explore cells, from cell theory and the microscope to organelles,
-tissues and organs, and diffusion and osmosis. Each lesson has a stop. A wrong answer sends the craft off course, with a hint.
+tissues and organs, and diffusion and osmosis. Most lessons have a stop. A wrong answer sends the craft off course, with a hint.
 
 Live site (once GitHub Pages is on): **https://gdrutz-blip.github.io/cellsgame/**
 Teacher page: **https://gdrutz-blip.github.io/cellsgame/teacher/**
@@ -25,8 +25,7 @@ Teacher page: **https://gdrutz-blip.github.io/cellsgame/teacher/**
 | 5 | Plant or Animal? |
 | 6 | Cell City |
 | 7 | Quiz Checkpoint (one question from each of Stops 1 to 6) |
-| 8 | The Organelle Menu |
-| 9 | Shape Fits the Job |
+| 8–9 | Shape Fits the Job |
 | 13 | One Cell or Many? |
 | 14 | Cells, Cells and More Cells |
 | 15 | Climb the Ladder |
