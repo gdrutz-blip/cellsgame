@@ -6,6 +6,7 @@
  * Lesson numbers follow the Cells teacher guide (25 lessons). Some lessons have no stop:
  *   Lessons 8 and 9 (Cells Quiz day, then Build-an-Organelle planning) share one stop.
  *   Lessons 10 to 12 (Build-an-Organelle build days and the Organelle Museum) have no stop.
+ *   Lesson 14 (the Cells, Cells and More Cells jigsaw) has no stop: jigsaw topics aren't on the test.
  *   The game sticks to the 7 core structures in the Cell City handout, Part B.
  *   Lessons 20 and 21 (News Desk days 2 and 3) were cut when the News Desk became one period.
  *   Lesson 24 is the unit test and Lesson 25 is a buffer day.
@@ -102,15 +103,6 @@
       ]
     },
     {
-      id: 'jigsaw', lesson: 14, icon: '🐌', name: 'Cells, Cells and More Cells', topic: 'How living things meet their needs',
-      lessonTitle: 'Jigsaw: Cells, Cells, and More Cells',
-      intro: 'Bacteria, diatoms, fungi, earthworms, sea stars and snails all get food, move and exchange gases. Each does it its own way.',
-      detours: [
-        'The craft slid off a snail’s slime trail.',
-        'An earthworm swallowed the craft along with a mouthful of soil.'
-      ]
-    },
-    {
       id: 'organize', lesson: 15, icon: '🪜', name: 'Climb the Ladder', topic: 'Cells, tissues, organs and systems',
       lessonTitle: 'Organization of Cells',
       intro: 'Zoom out. Cells make tissues, tissues make organs, organs make organ systems.',
@@ -158,7 +150,7 @@
     {
       id: 'checkpoint2', lesson: 22, icon: '🛰️', name: 'Second Checkpoint', topic: 'Mixed review of Lessons 13 to 19',
       lessonTitle: 'Retrieval Review', boss: true,
-      from: ['unicell', 'jigsaw', 'organize', 'diffuse', 'candy', 'potato', 'tech'],
+      from: ['unicell', 'organize', 'diffuse', 'candy', 'potato', 'tech'],
       intro: 'Find your weakest topics. This checkpoint mixes one question from each stop since Lesson 13.',
       detours: [
         'The craft lost its signal and has to retrace its path.',
